@@ -1,4 +1,4 @@
-from .category import Category
+from domain.category import Category
 
 class Transaction:
     def __init__(self, category: Category, description, date, amount):
@@ -11,7 +11,7 @@ class Transaction:
         return self.amount < 0
 
     def __str__(self):
-        print(f"Category: {self.category}\nDescription: {self.description}\nDate: {self.date}\nAmount: {self.amount}")
+        return f"Category: {self.category}\nDescription: {self.description}\nDate: {self.date}\nAmount: {self.amount}"
 
 # OBS:
 # - Compisição na linha 5 -> category: Category
